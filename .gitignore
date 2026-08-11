@@ -1,0 +1,5 @@
+# Don't commit binaries or the AHK runtime (link to autohotkey.com instead)
+*.exe
+*.zip
+GDAutocaster.log
+AutoHotkey/
